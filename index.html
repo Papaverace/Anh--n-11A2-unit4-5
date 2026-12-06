@@ -605,6 +605,21 @@ footer b{color:var(--lav)}
 :root:not([data-theme=light]) .cmpd,:root:not([data-theme=light]) .instr{background:var(--star);border-color:#5A4E2E}
 :root:not([data-theme=light]) .fbox.aff,:root:not([data-theme=light]) .fbox.neg,:root:not([data-theme=light]) .fbox.int,:root:not([data-theme=light]) .cmpc{border-color:var(--line)}
 }
+/* speaking topic cards */
+#stabs{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;width:100%!important;max-width:none;overflow:visible!important;border-radius:0!important;background:none!important;border:0!important;padding:0!important;margin:0 0 22px}
+#stabs button{display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;row-gap:2px;align-items:center;text-align:start;padding:14px 16px;min-height:76px;background:var(--card);border:1px solid var(--line);border-radius:16px!important;box-shadow:var(--sh);color:var(--ink);flex:none}
+#stabs button i{grid-row:1/3;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:600 15px var(--head);font-style:normal;color:var(--blue2);background:var(--ice2);border:1px solid #CFE2F8}
+#stabs button b{font:600 17px/1.2 var(--head);color:var(--ink);text-wrap:balance}
+#stabs button span{font:500 12px var(--body);color:var(--mute)}
+#stabs button:hover{border-color:var(--ice);transform:translateY(-2px);box-shadow:var(--sh2)}
+#stabs button.on{background:linear-gradient(150deg,#7387E2,#6579D9 60%,#8E80DA);border-color:transparent;box-shadow:0 10px 24px rgba(101,121,217,.3)}
+#stabs button.on b,#stabs button.on span{color:#fff}
+#stabs button.on i{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.45);color:#fff}
+:root[data-theme=dark] #stabs button i{border-color:var(--line2)}
+:root[data-theme=dark] #stabs button.on{background:#2B3870;border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}:root[data-theme=dark] #stabs button.on b,:root[data-theme=dark] #stabs button.on span{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) #stabs button i{border-color:var(--line2)}:root:not([data-theme=light]) #stabs button.on{background:#2B3870;border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}:root:not([data-theme=light]) #stabs button.on b,:root:not([data-theme=light]) #stabs button.on span{color:#fff}}
+@media(max-width:1100px){#stabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#stabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#stabs button{grid-template-columns:34px minmax(0,1fr);padding:12px;min-height:68px}#stabs button i{width:34px;height:34px;font-size:13px}#stabs button b{font-size:15.5px}#stabs button span{font-size:11.5px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest("table").rows[0].cells[i]?.textContent||""}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -752,7 +767,12 @@ footer b{color:var(--lav)}
 <label>Tốc độ đọc<span class="rate"><input type="range" id="rate" min="0.6" max="1.2" step="0.1" value="0.9" aria-label="Tốc độ"><b id="rateV">0.9×</b></span></label>
 <p class="muted small" id="srNote" style="margin:0;align-self:center"></p>
 </div></div>
-<div class="tabs" id="stabs"><button data-s="words" class="on"><b>Từ vựng</b><span>Words & phrases</span></button><button data-s="idioms"><b>Thành ngữ</b><span>Idioms in context</span></button><button data-s="sent"><b>Câu mẫu ngữ pháp</b><span>Grammar sentences</span></button><button data-s="pres"><b>Thuyết trình ASEAN</b><span>Unit 4 presentation</span></button><button data-s="cop"><b>Thuyết trình COP</b><span>Unit 5 presentation</span></button></div>
+<div class="tabs" id="stabs" role="tablist" aria-label="Chủ đề luyện nói">
+<button data-s="words" class="on"><i>Aa</i><b>Từ vựng</b><span>Words & phrases</span></button>
+<button data-s="idioms"><i>❝</i><b>Thành ngữ</b><span>Idioms in context</span></button>
+<button data-s="sent"><i>§</i><b>Câu mẫu ngữ pháp</b><span>Grammar sentences</span></button>
+<button data-s="pres"><i>U4</i><b>Thuyết trình ASEAN</b><span>Unit 4 presentation</span></button>
+<button data-s="cop"><i>U5</i><b>Thuyết trình COP</b><span>Unit 5 presentation</span></button></div>
 <div id="sbody"></div>
 </div></section>
 
