@@ -277,6 +277,85 @@ li.tf .eopt.ok{background:var(--ok);color:#fff}li.tf .eopt.bad{background:var(--
 #stabs button.on{border-color:var(--blue);background:var(--ice2);box-shadow:inset 0 0 0 1px var(--blue)}
 #stabs button.on b{color:var(--blue2)}
 #sbody .li b{font:500 17px/1.45 var(--body)!important;color:var(--ink)}
+/* vocabulary index */
+.vhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.vcount{font:500 13px var(--mono);color:var(--mute);margin:0;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card)}.vcount b{color:var(--blue);font-weight:600}
+.vmodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.vmodes button{display:grid;gap:2px;text-align:start;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh)}
+.vmodes button b{font:600 16px var(--head)}.vmodes button span{font:500 11.5px var(--mono);color:var(--mute)}
+.vmodes button:hover{border-color:var(--ice)}.vmodes button.on{border-color:var(--blue);background:var(--ice2);box-shadow:inset 0 0 0 1px var(--blue)}.vmodes button.on b{color:var(--blue2)}
+.vbar{display:grid;grid-template-columns:minmax(0,2fr) repeat(5,minmax(0,1fr));gap:10px;padding:14px 16px;margin-bottom:16px;align-items:end}
+.vbar label{display:grid;gap:5px;font:500 11.5px var(--mono);color:var(--mute)}
+.vbar select,.vbar input{width:100%;font:400 15px var(--body)}
+.vtwrap{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh);overflow:auto;max-height:76vh}
+.vtab{border:0;border-radius:0;min-width:880px}
+.vtab thead th{position:sticky;top:0;z-index:2;background:var(--deep);color:#fff;font:600 12px var(--mono);letter-spacing:.02em;padding:12px 14px;border-bottom:0}
+:root[data-theme=dark] .vtab thead th{color:#0E131D}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .vtab thead th{color:#0E131D}}
+.vtab td{padding:12px 14px;font-size:15px}
+.vtab tbody tr:hover td{background:var(--sky)}
+.vtab tr.done td{background:var(--okbg)}
+.vtab .num{font:500 12.5px var(--mono);color:var(--mute);width:52px}
+.vw{display:flex;align-items:center;gap:8px}.vw b{font:600 16px var(--head);color:var(--ink)}.vw .spk{width:32px;height:32px}.vw .spk svg{width:16px;height:16px}
+.vsrc{font:500 11px var(--mono);color:var(--mute);margin-top:4px;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.vtab .ipa{font:500 13px var(--mono);color:var(--line2);text-align:center;width:60px}
+.wf{display:inline-block;font:600 11.5px var(--mono);color:var(--acc);background:var(--lav2);border:1px solid var(--lav);border-radius:5px;padding:1px 6px;margin:0 4px 4px 0}
+.vex{color:var(--mute);font-size:14px;max-width:38ch}
+.ck{display:inline-grid;place-items:center;width:44px;height:44px;cursor:pointer}
+.ck input{position:absolute;opacity:0;width:1px;height:1px}
+.ck span{width:22px;height:22px;border-radius:6px;border:1.5px solid var(--line2);background:var(--card);display:grid;place-items:center}
+.ck input:checked+span{background:var(--ok);border-color:var(--ok)}
+.ck input:checked+span::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-1px)}
+.ck input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+.rvstart h3{margin:2px 0 6px}
+/* grammar */
+.gwrap.wide{grid-template-columns:minmax(0,1fr)}.gwrap.wide .gnav{position:static;display:flex;flex-wrap:wrap;gap:4px}.gwrap.wide .gsec{display:none}.gwrap.wide .gnav button{flex:none;min-height:38px;padding:7px 10px}
+.gov td:nth-child(3){min-width:200px}.gov td:nth-child(4){min-width:190px}.gov td:nth-child(5){min-width:200px}
+.gsec{font:600 11px var(--mono);color:var(--mute);padding:8px 10px 2px;letter-spacing:.04em}
+.gvi{font:600 17px var(--head);color:var(--blue2);margin:0 0 6px}
+.gh{margin:26px 0 10px;font-size:15px;font:600 13px var(--mono);color:var(--mute);display:flex;align-items:center;gap:8px}
+.gh::after{content:"";flex:1;height:1px;background:var(--line)}
+.fboxes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--sh);border-top:3px solid var(--ok)}
+.fbox.neg{border-top-color:var(--bad)}.fbox.int{border-top-color:var(--line2)}
+.fbl{display:block;font:600 12px var(--mono);margin-bottom:10px;color:var(--ok)}.neg .fbl{color:var(--bad)}.int .fbl{color:var(--mute)}
+.fline{font:500 15px/1.5 var(--mono);color:var(--ink);padding:6px 0;border-bottom:1px dashed var(--line)}.fline:last-child{border-bottom:0}
+.big2{font-size:16.5px;border:0;padding:4px 0 10px}
+.fs,.fa,.fv,.fo{padding:1px 5px;border-radius:5px;font-weight:600}
+.fs{background:var(--ice2);color:var(--blue2)}
+.fa{background:var(--lav2);color:var(--acc)}
+.fv{background:var(--okbg);color:var(--ok)}
+.fo{background:#FFF3DC;color:#9A5B00}
+:root[data-theme=dark] .fo{background:#2E2410;color:#F2C46D}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .fo{background:#2E2410;color:#F2C46D}}
+.fn{color:var(--mute);font-weight:400;font-size:.88em}
+.fleg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;font:500 12px var(--mono)}
+.gov td{font-size:14px}.gov td:first-child{min-width:170px}.gov td:nth-child(2){min-width:220px}.gov .fline{font-size:13px;padding:4px 0}
+.gov ul.clean li{margin-bottom:4px}
+.glink{border:0;background:none;padding:0;text-align:start;color:var(--blue2);font:600 15px var(--head)}.glink:hover{text-decoration:underline}
+.sigs{display:flex;flex-wrap:wrap;gap:6px}
+.sig{display:inline-flex;align-items:center;font:500 13px var(--mono);color:var(--deep);background:var(--card);border:1px solid var(--ice);border-radius:6px;padding:4px 9px;min-height:32px}
+button.sig:hover{background:var(--ice2);border-color:var(--blue)}
+.sig.sm{font-size:11.5px;padding:2px 6px;min-height:0;margin:0 4px 4px 0}
+.cmp{margin-top:16px}.cmp h3{display:flex;align-items:center;gap:10px}
+.pn.sm{width:30px;height:30px;font-size:13px;flex:none}
+.cmpg{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch;margin-top:12px}
+.cmpc{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg);display:grid;gap:8px;align-content:start}
+.vs{align-self:center;font:600 12px var(--mono);color:var(--mute);border:1px solid var(--line2);border-radius:99px;padding:4px 8px;background:var(--card)}
+.cmpd{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--lav2);border:1px solid var(--lav);font-size:14.5px}
+@media(max-width:1000px){.vbar{grid-template-columns:repeat(3,minmax(0,1fr))}.vsearch{grid-column:1/-1}.fboxes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.cmpg{grid-template-columns:minmax(0,1fr)}.vs{justify-self:center}
+.vmodes{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}.vmodes button{padding:10px}.vmodes button span{display:none}
+.vbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vtwrap{overflow:visible;max-height:none;background:none;border:0;box-shadow:none}
+.vtab{min-width:0;background:none}.vtab thead{display:none}.vtab,.vtab tbody,.vtab tr,.vtab td{display:block}
+.vtab tr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:10px 12px;position:relative;box-shadow:var(--sh)}
+.vtab td{border:0;padding:3px 0;background:none!important}
+.vtab td.num{position:absolute;top:12px;right:56px;width:auto}
+.vtab td[data-l="Đã học"]{position:absolute;top:2px;right:4px}
+.vtab td.ipa{display:none}
+.vtab td[data-l="Meaning"]::before,.vtab td[data-l="Example"]::before,.vtab td[data-l="Form"]::before{content:attr(data-l)" · ";font:500 11px var(--mono);color:var(--mute)}
+.vtab tr.done{border-color:var(--ok)}.vex{max-width:none}}
 footer{padding:30px 16px;color:var(--mute);font:400 13px var(--body);text-align:center;border-top:1px solid var(--line);background:var(--card);margin-top:20px}
 footer b{color:var(--blue)}
 .svgt{fill:var(--mute)}
@@ -364,7 +443,7 @@ footer b{color:var(--blue)}
 <section class="view" id="v-learn"><div class="wrap">
 <div class="phead"><div><span class="lab">Learn</span><h2>Học bài</h2><p>Từ vựng, word family, idioms, collocations, ngữ pháp và kỹ năng của Unit 4 và Unit 5.</p></div></div>
 <div class="tabs" id="ltabs">
-<button data-t="cards" class="on">Thẻ từ vựng</button><button data-t="wf">Word family</button><button data-t="idioms">Idioms</button><button data-t="col">Collocations & Phrasal verbs</button><button data-t="gram">Ngữ pháp</button><button data-t="skill">Kỹ năng</button>
+<button data-t="cards" class="on">Vocabulary</button><button data-t="wf">Word family</button><button data-t="idioms">Idioms</button><button data-t="col">Collocations & Phrasal verbs</button><button data-t="gram">Grammar</button><button data-t="skill">Kỹ năng</button>
 </div>
 <div id="lbody"></div>
 </div></section>
@@ -679,8 +758,8 @@ addEventListener("hashchange",route);
 /* hero dots */
 $("#dots").innerHTML=Array.from({length:10},(_,i)=>{const a=i/10*Math.PI*2;const x=195+190*Math.cos(a),y=200+54*Math.sin(a);const r=-14*Math.PI/180;const dx=x-195,dy=y-200;
  return `<circle cx="${(195+dx*Math.cos(r)-dy*Math.sin(r)).toFixed(1)}" cy="${(200+dx*Math.sin(r)+dy*Math.cos(r)).toFixed(1)}" r="6" fill="${i%2?"#C8B9E8":"#ffffff"}" stroke="#4169C9" stroke-width="2"/>`}).join("");
-function stats(){const known=store.get("known",[]).length;const best=store.get("best",null);const vb=store.get("vbest",0);
- $("#stats").innerHTML=`<div class="stat"><b>${known}/${V.length}</b>thẻ đã thuộc</div><div class="stat"><b>${best==null?"—":best+"%"}</b>điểm test cao nhất</div><div class="stat"><b>${vb}</b>kỷ lục đua động từ</div>`}
+function stats(){const kk=store.get("known",[]);const known=IDX.filter(r=>isKnown(r,kk)).length;const best=store.get("best",null);const vb=store.get("vbest",0);
+ $("#stats").innerHTML=`<div class="stat"><b>${known}/${IDX.length}</b>từ đã học</div><div class="stat"><b>${best==null?"—":best+"%"}</b>điểm test cao nhất</div><div class="stat"><b>${vb}</b>kỷ lục đua động từ</div>`}
 
 /* ================= GRAMMAR (detailed) ================= */
 const GR=[
@@ -782,36 +861,156 @@ table:[["V-ing (Gerund)","Unit 4","Acts as a NOUN (subject, object, after prepos
 tip:["Mẹo thử: che phần V-ing đi. Nếu phần còn lại vẫn là một câu đủ S + V → đó là mệnh đề phân từ. Nếu câu bị thiếu chủ ngữ / tân ngữ → V-ing là Gerund."],
 q:[["“Swimming in the sea is fun.” – “Swimming” là…",["Gerund (chủ ngữ)","Present participle","Past participle"],"Che “Swimming in the sea” đi → câu thiếu chủ ngữ → Gerund."],["“Swimming in the sea, we saw a dolphin.” – “Swimming…” là…",["Present participle clause","Gerund (chủ ngữ)","Bare infinitive"],"Che phần đầu → “we saw a dolphin” vẫn đủ câu → mệnh đề phân từ."]]}
 ];
-let gi=0;
+/* ================= GRAMMAR (overview · formulas · signal words · comparison) ================= */
+let gi=0,gsp=null;
 const hl=s=>esc(s).replace(/\[\[(.+?)\]\]/g,"<mark>$1</mark>");
 const plain=s=>s.replace(/\[\[|\]\]/g,"");
-function gramView(){return `<div class="gwrap"><aside class="gnav" id="gnav">${GR.map((g,i)=>`<button data-gi="${i}" class="${i===gi?"on":""}"><span class="pill ${g.u==5?"u5":""}">U${g.u}</span> ${esc(g.t)}</button>`).join("")}</aside><div id="gbody"></div></div>`}
-function gramShow(i){gi=i;const g=GR[i];$$("#gnav button").forEach((b,k)=>b.classList.toggle("on",k===i));const ab=$("#gnav .on");if(ab&&innerWidth<=860)ab.parentNode.scrollTo({left:ab.offsetLeft-16,behavior:"smooth"});
+/* names, negative forms and signal words – taken from the existing lesson text */
+const GMETA={
+gerund:{en:"Gerund (V-ing)",vi:"Danh động từ",neg:["not + V-ing","Not having enough sleep is bad for you."],sig:["giới từ + V-ing (in, on, at, for, about, of, without…)","go + V-ing",...GER_X]},
+toinf:{en:"Full infinitive (to V)",vi:"Động từ nguyên mẫu có “to”",neg:["not + to V","He decided not to go."],sig:["in order to / so as to (mục đích)","too + adj + to V","adj + enough + to V","delighted, glad, happy, pleased, sad, sorry","essential, important, necessary, vital","would prefer"]},
+bare:{en:"Bare infinitive (V0)",vi:"Động từ nguyên mẫu không “to”",neg:["had better not + V0","You'd better not drop litter here."],sig:["can, could, should, must","will, would, may, might","had better","would rather"]},
+core:{en:"Core sentence structures: V-ing vs V3",vi:"3 cấu trúc câu cốt lõi",sig:["V-ing / V3 đầu câu + dấu phẩy","S + V, V-ing / V3 (cuối câu)","N + V-ing / V3 + V (sau danh từ)"]},
+pres:{en:"Present participle clause (V-ing)",vi:"Mệnh đề phân từ hiện tại – chủ động",neg:["Not + V-ing, S + V","Not knowing the way, we asked a local person."],sig:["thay cho when / while / after","thay cho because / since / as","so / and as a result (kết quả)","sau lời nói trực tiếp","hai vế cùng chủ ngữ"]},
+past:{en:"Past participle clause (V3/-ed)",vi:"Mệnh đề phân từ quá khứ – bị động",sig:["thay cho because + bị động","thay cho if + bị động","chủ ngữ BỊ / ĐƯỢC làm"]},
+perfect:{en:"Perfect & passive participles",vi:"Phân từ hoàn thành & bị động",sig:["Having + V3 (xong trước)","Being + V3 (bị động, cùng lúc)","Having been + V3 (bị động, xong trước)"]},
+bridge:{en:"Gerund (U4) vs Participle (U5)",vi:"So sánh Unit 4 và Unit 5",sig:["V-ing làm chủ ngữ / tân ngữ → Gerund","V-ing …, S + V → Participle","che phần V-ing để thử"]}};
+const COMP=[
+{t:"Gerund (Unit 4) vs Present participle (Unit 5)",a:["Gerund = DANH TỪ","V-ing + V · S + V + V-ing",["[[Jogging]] is good for you.","I enjoy [[hiking]]."]],b:["Participle = rút gọn MỆNH ĐỀ","V-ing …, S + V",["[[Opening]] my bag, I found a scorpion.","[[Arriving]] early, I had time to look around."]],d:"Che phần V-ing đi. Nếu phần còn lại vẫn là một câu đủ S + V → mệnh đề phân từ. Nếu câu bị thiếu chủ ngữ / tân ngữ → V-ing là Gerund."},
+{t:"would rather + V0 vs would prefer + to V",a:["would rather + V0","S + would rather + V0",["Ian would rather [[live]] in the city."]],b:["would prefer + to V","S + would prefer + to V",["Alex would prefer [[to have]] the chocolate mousse."]],d:"Cùng nghĩa “thích … hơn”, nhưng would rather + V0 còn would prefer + to V."},
+{t:"V-ing (chủ động) vs V3 (bị động)",a:["V-ing – chủ ngữ TỰ làm","V-ing, S + V",["[[Growing]] in natural conditions, plants and trees use energy from sunlight and carbon dioxide to develop."]],b:["V3 – chủ ngữ BỊ / ĐƯỢC làm","V3 / -ed, S + V",["[[Harvested]] when they reach maturity, the plant materials are transported to a machine for pre-processing."]],d:"Ví dụ nhanh: Writing the letter, she… (cô ấy viết thư) / Written in English, the letter… (lá thư được viết)."},
+{t:"Having + V3 vs Having been + V3",a:["Having + V3 – chủ động, xong trước","Having + V3, S + V",["[[Having climbed]] to the top of the hill, I could see all the way to the Mediterranean."]],b:["Having been + V3 – bị động, xong trước","Having been + V3, S + V",["[[Having been woken up]] by a scratching sound, I found a large rat trying to get into my backpack."]],d:"Cả hai đều xảy ra TRƯỚC hành động chính; khác nhau ở chỗ chủ ngữ tự làm (Having + V3) hay bị làm (Having been + V3)."},
+{t:"look forward to + V-ing vs decide + to V",a:["“to” là GIỚI TỪ → V-ing","look forward to + V-ing",["I'm looking forward to [[meeting]] the exchange students."]],b:["“to” của động từ nguyên mẫu","decide + to V",["We've decided [[to move]] house."]],d:"look forward to, be used to, object to: “to” là giới từ nên theo sau là V-ing (look forward to meeting, không phải to meet)."}];
+/* colour-coded formula: Subject · Auxiliary/marker · Main verb / verb form · Object/Noun */
+function fml(f){return f.split(/(\([^)]*\)|V3\s*\/\s*-ed|V-ing|V3|V0|to V|-ed|Having been|Having|Being|had better(?: not)?|would rather|would prefer|modal|too|enough|giới từ|Not|not|\bS\b|\bV\b|\bN\b|\badj\b|\bO\b)/).map(t=>{if(!t)return"";
+ let c=/^\(/.test(t)?"fn":/^S$/.test(t)?"fs":/^(N|O|adj)$/.test(t)?"fo":/^(V|V-ing|V3|V0|to V|-ed|V3\s*\/\s*-ed)$/.test(t)?"fv":/^(Having been|Having|Being|had better( not)?|would rather|would prefer|modal|too|enough|giới từ|Not|not)$/.test(t)?"fa":"";
+ return c?`<span class="${c}">${esc(t)}</span>`:esc(t)}).join("")}
+const FLEG=`<div class="fleg"><span class="fs">Subject</span><span class="fa">Auxiliary / marker</span><span class="fv">Main verb / verb form</span><span class="fo">Object / noun</span></div>`;
+const sigTags=a=>`<div class="sigs">${a.map(x=>`<button class="sig" data-say="${esc(x.replace(/\(.*?\)/g,""))}">${esc(x)}</button>`).join("")}</div>`;
+function gramView(){return `<div class="gwrap"><aside class="gnav" id="gnav">
+ <span class="gsec">Tổng hợp</span>
+ <button data-gs="ov">Grammar overview</button><button data-gs="sig">Signal words</button><button data-gs="cmp">Comparison</button>
+ <span class="gsec">Cấu trúc</span>
+ ${GR.map((g,i)=>`<button data-gi="${i}"><span class="pill ${g.u==5?"u5":""}">U${g.u}</span> ${esc(g.t)}</button>`).join("")}</aside><div id="gbody"></div></div>`}
+function gnavOn(sel){$$("#gnav button").forEach(b=>b.classList.toggle("on",b.matches(sel)));const ab=$("#gnav .on");if(ab&&innerWidth<=860)ab.parentNode.scrollTo({left:ab.offsetLeft-16,behavior:"smooth"})}
+function gramSpecial(k){gsp=k;gnavOn(`[data-gs="${k}"]`);$(".gwrap").classList.add("wide");let h="";
+ if(k==="ov")h=`<div class="card"><span class="lab">Grammar overview</span><h2 style="margin:4px 0 6px">Tổng hợp cấu trúc ngữ pháp Unit 4 – 5</h2><p class="muted" style="margin:0">Bài học Unit 4 và Unit 5 không có phần thì (tense); bảng dưới tổng hợp toàn bộ cấu trúc ngữ pháp có trong đề cương. Bấm tên cấu trúc để xem chi tiết.</p></div>
+ <div class="card" style="margin-top:16px;padding:0;overflow:hidden">${FLEG.replace('class="fleg"','class="fleg" style="padding:14px 18px 0"')}<div class="scroll" style="padding:14px 18px 18px"><table class="gov stack"><thead><tr><th>Structure</th><th>Formula</th><th>Usage</th><th>Signal words</th><th>Example</th></tr></thead><tbody>
+ ${GR.map((g,i)=>{const m=GMETA[g.id]||{};const ex=g.p[0].ex[0][0];return `<tr><td><button class="glink" data-gi="${i}"><b>${esc(m.en||g.t)}</b></button><br><span class="muted small">${esc(m.vi||"")}</span><br>${uPill(g.u)}</td><td>${g.f.map(x=>`<div class="fline">${fml(x)}</div>`).join("")}</td><td><ul class="clean small">${g.p.map(p=>`<li>${esc(p.h)}</li>`).join("")}</ul></td><td>${(m.sig||[]).slice(0,4).map(x=>`<span class="sig sm">${esc(x)}</span>`).join("")}${(m.sig||[]).length>4?`<span class="muted small"> +${m.sig.length-4}</span>`:""}</td><td class="small">${hl(ex)}</td></tr>`}).join("")}</tbody></table></div></div>`;
+ if(k==="sig"){const adjs=["delighted","glad","happy","pleased","sad","sorry","essential","important","necessary","vital"];
+  h=`<div class="card"><span class="lab">Signal words</span><h2 style="margin:4px 0 6px">Dấu hiệu nhận biết</h2><p class="muted" style="margin:0">Thấy những từ / cụm này → nghĩ ngay đến dạng động từ tương ứng. Bấm vào tag để nghe phát âm.</p></div>
+  <div class="cols" style="margin-top:16px">
+  <div class="card"><h3>→ V-ing <span class="muted small">(Gerund)</span></h3><p class="qhead">Cụm cố định & giới từ</p>${sigTags(GMETA.gerund.sig)}<p class="qhead" style="margin-top:14px">Động từ + V-ing · ${GER.length}</p>${sigTags(GER)}</div>
+  <div class="card"><h3>→ to V <span class="muted small">(Full infinitive)</span></h3><p class="qhead">Cấu trúc</p>${sigTags(["too + adj + to V","adj + enough + to V","would prefer","in order to / so as to"])}<p class="qhead" style="margin-top:14px">Tính từ + to V</p>${sigTags(adjs)}<p class="qhead" style="margin-top:14px">Động từ + to V · ${INF.length}</p>${sigTags(INF)}</div>
+  <div class="card"><h3>→ V0 <span class="muted small">(Bare infinitive)</span></h3>${sigTags(V0)}</div>
+  <div class="card"><h3>→ Mệnh đề phân từ <span class="muted small">(Unit 5)</span></h3><p class="qhead">V-ing – chủ động</p>${sigTags(GMETA.pres.sig)}<p class="qhead" style="margin-top:14px">V3 – bị động</p>${sigTags(GMETA.past.sig)}<p class="qhead" style="margin-top:14px">Hoàn thành & bị động</p>${sigTags(GMETA.perfect.sig)}</div></div>`}
+ if(k==="cmp")h=`<div class="card"><span class="lab">Comparison</span><h2 style="margin:4px 0 6px">Các cặp cấu trúc dễ nhầm</h2><p class="muted" style="margin:0">Đặt cạnh nhau để thấy rõ khác biệt về cấu trúc và cách dùng.</p></div>
+ ${COMP.map((c,i)=>`<section class="cmp card"><h3><span class="pn sm">${i+1}</span>${esc(c.t)}</h3><div class="cmpg">${[c.a,c.b].map(s=>`<div class="cmpc"><p class="qhead">${esc(s[0])}</p><div class="fline big2">${fml(s[1])}</div>${s[2].map(e=>`<div class="exr"><div class="t"><div class="en">${hl(e)}</div></div>${spkBtn(plain(e))}</div>`).join("")}</div>`).join('<div class="vs">vs</div>')}</div><p class="cmpd"><b>Khác biệt chính:</b> ${esc(c.d)}</p></section>`).join("")}`;
+ $("#gbody").innerHTML=h}
+function gramShow(i){gsp=null;gi=i;$(".gwrap").classList.remove("wide");const g=GR[i];const m=GMETA[g.id]||{};gnavOn(`[data-gi="${i}"]`);
  const chipsOf=n=>`<div class="chips" style="margin:10px 0 12px">${(n==="GER"?GER:INF).map(x=>`<button class="chip" data-say="${esc(x)}">${esc(x)}</button>`).join("")}</div>`;
- $("#gbody").innerHTML=`<div class="card ghead"><div class="row">${uPill(g.u)}<span class="muted small">Mục ${i+1}/${GR.length}</span></div><h2 style="margin:8px 0 4px">${esc(g.t)}</h2><p class="muted" style="font-weight:600">${esc(g.sub)}</p>
- <div class="formula"><span class="flab">Công thức</span>${g.f.map(x=>`<code>${esc(x)}</code>`).join("")}</div><p style="margin:14px 0 0">${esc(g.intro)}</p></div>
+ $("#gbody").innerHTML=`<div class="card ghead"><div class="row">${uPill(g.u)}<span class="muted small" style="font-family:var(--mono);font-size:12px">Mục ${i+1}/${GR.length}</span></div>
+ <h2 style="margin:8px 0 2px">${esc(m.en||g.t)}</h2><p class="gvi">${esc(g.sub)}</p>
+ <p style="margin:14px 0 0">${esc(g.intro)}</p></div>
+ <h3 class="gh">Công thức</h3>
+ <div class="fboxes"><div class="fbox aff"><span class="fbl">AFFIRMATIVE (+)</span>${g.f.map(x=>`<div class="fline">${fml(x)}</div>`).join("")}</div>
+ <div class="fbox neg"><span class="fbl">NEGATIVE (−)</span>${m.neg?`<div class="fline">${fml(m.neg[0])}</div><div class="ex small" style="margin-top:6px">${esc(m.neg[1])}</div>`:`<p class="muted small" style="margin:0">Bài học không nêu dạng phủ định riêng cho cấu trúc này.</p>`}</div>
+ <div class="fbox int"><span class="fbl">INTERROGATIVE (?)</span><p class="muted small" style="margin:0">Không áp dụng — đây không phải một thì nên không có dạng câu hỏi riêng; câu hỏi dùng trợ động từ của mệnh đề chính.</p></div></div>
+ ${FLEG}
+ <h3 class="gh">Cách dùng & ví dụ</h3>
  ${g.p.map((p,k)=>`<section class="pt"><div class="pn">${k+1}</div><div><h3>${esc(p.h)}</h3><p class="muted">${esc(p.d)}</p>${p.chips?chipsOf(p.chips):""}
  <div class="exs">${p.ex.map(e=>`<div class="exr"><div class="t"><div class="en">${hl(e[0])}</div><div class="vi">${esc(e[1])}</div>${e[2]?`<div class="eq">${esc(e[2])}</div>`:""}</div>${spkBtn(plain(e[0]))}</div>`).join("")}</div></div></section>`).join("")}
- ${g.table?`<div class="card" style="margin-top:18px"><h3>Bảng tóm tắt</h3><div class="scroll"><table class="stack"><thead><tr>${(g.th||["Dạng","Thể","Thời điểm so với hành động chính"]).map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${g.table.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`:""}
- <div class="note"><b>Lưu ý & mẹo</b><ul class="clean" style="margin-top:6px">${g.tip.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
+ ${m.sig?`<h3 class="gh">Dấu hiệu nhận biết</h3><div class="card">${sigTags(m.sig)}</div>`:""}
+ ${g.table?`<h3 class="gh">Bảng tóm tắt</h3><div class="card"><div class="scroll"><table class="stack"><thead><tr>${(g.th||["Dạng","Thể","Thời điểm so với hành động chính"]).map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${g.table.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`:""}
+ <div class="note"><b>Lưu ý & lỗi thường gặp</b><ul class="clean" style="margin-top:6px">${g.tip.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
  <div class="card" style="margin-top:18px"><h3>Kiểm tra nhanh</h3><div class="list" id="gq">${g.q.map((q,k)=>{const o=shuf(q[1]);return `<div class="gqi" data-a="${esc(q[1][0])}" data-e="${esc(q[2])}"><b>${k+1}. ${esc(q[0])}</b><div class="row" style="margin-top:8px">${o.map(x=>`<button class="opt gqo" data-v="${esc(x)}">${esc(x)}</button>`).join("")}</div><div class="small gqf"></div></div>`}).join("")}</div></div>
  <div class="row" style="justify-content:space-between;margin-top:18px"><button class="btn g" id="gPrev" ${i===0?"hidden":""}>← ${i>0?esc(GR[i-1].t):""}</button><button class="btn" id="gNext" ${i===GR.length-1?"hidden":""}>${i<GR.length-1?esc(GR[i+1].t):""} →</button></div>`;
  $("#gPrev").onclick=()=>{gramShow(gi-1);$("#lbody").scrollIntoView({block:"start"})};$("#gNext").onclick=()=>{gramShow(gi+1);$("#lbody").scrollIntoView({block:"start"})};
  $("#gq").onclick=e=>{const b=e.target.closest(".gqo");if(!b)return;const w=b.closest(".gqi");if(w.dataset.done)return;w.dataset.done=1;const a=w.dataset.a;
   w.querySelectorAll(".gqo").forEach(x=>{if(x.dataset.v===a)x.classList.add("ok");else if(x===b)x.classList.add("bad")});
   w.querySelector(".gqf").innerHTML=(b.dataset.v===a?'<span class="ok-t">Đúng rồi!</span> ':'<span class="bad-t">Chưa đúng.</span> ')+esc(w.dataset.e)}}
-function gramInit(){$("#gnav").onclick=e=>{const b=e.target.closest("[data-gi]");if(b)gramShow(+b.dataset.gi)};gramShow(gi)}
+let gfirst=true;
+function gramInit(){$("#lbody").onclick=e=>{const b=e.target.closest("[data-gi]");if(b){gramShow(+b.dataset.gi);if(b.classList.contains("glink"))$("#lbody").scrollIntoView({block:"start"});return}const s=e.target.closest("[data-gs]");if(s)gramSpecial(s.dataset.gs)};if(gfirst){gfirst=false;gramSpecial("ov")}else if(gsp)gramSpecial(gsp);else gramShow(gi)}
+
+/* ================= VOCABULARY INDEX (built from the existing data, nothing new) ================= */
+const GAMES=[["Tug of war","kéo co"],["Stilt walking","đi cà kheo"],["Blind man's buff","bịt mắt bắt dê"],["Swing festival","hội đu"],["Sack race","nhảy bao bố"],["Pot breaking","đập niêu"],["Spinning tops","đánh quay"]];
+const FGROUP={n:"n",np:"n",v:"v",vp:"v","phrasal v":"v",adj:"adj",adv:"adv",idiom:"idiom"};
+const SRCN={yv:"ASEAN Youth vocab",key:"Key term",gs:"Handout · Getting Started",cop:"Handout · UN Climate Conferences",ext:"Từ trong bài",wf:"Word family",id:"Idiom",game:"Traditional game"};
+const IDX=(()=>{const m=new Map(),out=[];
+ const add=(w,u,form,vi,ex,src)=>{w=String(w).replace(/\(.*?\)/g,"").trim();if(!w||w==="—")return;const k=w.toLowerCase();let r=m.get(k);
+  if(!r){r={w,k,u,forms:[],vi:"",ex:"",src:[]};m.set(k,r);out.push(r)}
+  if(form&&!r.forms.includes(form))r.forms.push(form);if(vi&&!r.vi)r.vi=vi;if(ex&&!r.ex)r.ex=ex;if(src&&!r.src.includes(src))r.src.push(src)};
+ V.forEach(v=>add(v[0],v[3],POS[v[0]]||"",v[1],v[2],v[4]||(v[3]==4?"yv":"ext")));
+ ID.forEach(i=>add(i[0],i[4],"idiom",i[1],i[3],"id"));
+ [[WF4,4],[WF5,5]].forEach(([rows,u])=>rows.forEach(r=>r.forEach((c,ci)=>c.split(/,|\/|≠/).forEach(x=>add(x,u,["n","v","adj","adv"][ci],"","","wf")))));
+ GAMES.forEach(g=>add(g[0],4,"",g[1],"","game"));
+ const sm=new Map(SCR.map(s=>[s[0].toLowerCase(),s[1]]));out.forEach(r=>{if(!r.vi&&sm.has(r.k))r.vi=sm.get(r.k)});
+ out.forEach((r,i)=>r.n=i+1);return out})();
+let deck=[],di=0,dfil="all";
+const VF={q:"",u:"all",f:"all",s:"all",o:"order",st:"all",m:"table"};
+const isKnown=(r,k)=>k.includes(r.k)||k.includes(r.w);
+function vFiltered(){const k=store.get("known",[]);const q=VF.q.trim().toLowerCase();
+ let a=IDX.filter(r=>(VF.u==="all"||r.u==VF.u)&&(VF.f==="all"||r.forms.some(f=>FGROUP[f]===VF.f))&&(VF.s==="all"||r.src.includes(VF.s))&&(VF.st==="all"||(VF.st==="done"?isKnown(r,k):!isKnown(r,k)))&&(!q||(r.w+" "+r.vi+" "+r.ex).toLowerCase().includes(q)));
+ if(VF.o==="az")a=[...a].sort((x,y)=>x.w.localeCompare(y.w,"en",{sensitivity:"base"}));if(VF.o==="za")a=[...a].sort((x,y)=>y.w.localeCompare(x.w,"en",{sensitivity:"base"}));return a}
+function toggleKnown(r){let k=store.get("known",[]);k=isKnown(r,k)?k.filter(x=>x!==r.k&&x!==r.w):[...k,r.k];store.set("known",k)}
+function vCount(){const a=vFiltered(),k=store.get("known",[]);$("#vCount").innerHTML=`<b>${a.length}</b> / ${IDX.length} mục · đã học <b>${IDX.filter(r=>isKnown(r,k)).length}</b>`}
+function vRender(){vCount();$$("#vModes button").forEach(b=>b.classList.toggle("on",b.dataset.m===VF.m));
+ if(VF.m==="table")vTable();else if(VF.m==="flash")vFlash();else vReview()}
+function vTable(){const a=vFiltered(),k=store.get("known",[]);
+ $("#vPane").innerHTML=a.length?`<div class="vtwrap"><table class="vtab"><thead><tr><th>STT</th><th>English word</th><th title="Đề cương chưa có phiên âm">IPA</th><th>Word form</th><th>Vietnamese meaning</th><th>Example</th><th>Đã học</th></tr></thead><tbody>
+ ${a.map(r=>`<tr class="${isKnown(r,k)?"done":""}"><td class="num" data-l="STT">${r.n}</td><td data-l="Word"><div class="vw"><b>${esc(r.w)}</b>${spkBtn(r.w)}</div><div class="vsrc">${uPill(r.u)} ${r.src.map(s=>`<span>${esc(SRCN[s]||s)}</span>`).join(" · ")}</div></td><td class="ipa" data-l="IPA">—</td><td data-l="Form">${r.forms.length?r.forms.map(f=>`<span class="wf">${esc(f)}</span>`).join(""):'<span class="muted">—</span>'}</td><td data-l="Meaning">${r.vi?esc(r.vi):'<span class="muted">—</span>'}</td><td class="vex" data-l="Example">${r.ex?esc(r.ex):'<span class="muted">—</span>'}</td><td data-l="Đã học"><label class="ck"><input type="checkbox" data-k="${esc(r.k)}" ${isKnown(r,k)?"checked":""} aria-label="Đánh dấu đã học: ${esc(r.w)}"><span></span></label></td></tr>`).join("")}
+ </tbody></table></div><p class="muted small" style="margin-top:10px">Cột IPA để trống vì đề cương và website chưa có phiên âm. Ô “—” nghĩa là dữ liệu gốc không có mục đó (ví dụ các từ trong bảng word family không kèm nghĩa / ví dụ).</p>`:'<div class="card"><p class="muted" style="margin:0">Không có từ nào khớp bộ lọc.</p></div>';
+ $("#vPane").onchange=e=>{const c=e.target.closest("input[data-k]");if(!c)return;const r=IDX.find(x=>x.k===c.dataset.k);toggleKnown(r);c.closest("tr").classList.toggle("done",c.checked);vCount()}}
+function vFlash(){$("#vPane").onchange=null;
+ $("#vPane").innerHTML=`<div class="deck"><div><div class="flip" id="flip" tabindex="0" role="button" aria-label="Lật thẻ"><div class="fi"><div class="face front" id="fFront"></div><div class="face back" id="fBack"></div></div></div>
+ <div class="row" style="justify-content:center;margin-top:14px"><button class="btn g" id="dPrev">← Trước</button><b id="dPos" class="meter"></b><button class="btn g" id="dNext">Sau →</button><button class="btn g" id="dShuf">Trộn thẻ</button><button class="btn o" id="dKnow"></button></div></div>
+ <div class="card"><h3>Tiến độ</h3><div class="bar"><i id="dBar"></i></div><p class="muted small" id="dTxt" style="margin-top:8px"></p><p class="small">Bấm vào thẻ để lật · phím ← → để chuyển. Thẻ dùng các mục có nghĩa tiếng Việt trong bộ lọc hiện tại.</p></div></div>`;
+ buildDeck();
+ $("#dShuf").onclick=()=>{deck=shuf(deck);di=0;showCard()};
+ $("#dPrev").onclick=()=>{if(deck.length){di=(di-1+deck.length)%deck.length;showCard()}};$("#dNext").onclick=()=>{if(deck.length){di=(di+1)%deck.length;showCard()}};
+ $("#flip").onclick=()=>$("#flip").classList.toggle("on");$("#flip").onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();$("#flip").classList.toggle("on")}};
+ $("#dKnow").onclick=()=>{if(!deck.length)return;toggleKnown(deck[di]);showCard();vCount()}}
+function buildDeck(){deck=vFiltered().filter(r=>r.vi);di=0;showCard()}
+function showCard(){const k=store.get("known",[]);$("#flip").classList.remove("on");
+ if(!deck.length){$("#fFront").innerHTML='<div class="w">Không có thẻ</div><div class="hint">Đổi bộ lọc để xem thêm.</div>';$("#fBack").innerHTML="";$("#dPos").textContent="0/0";$("#dKnow").textContent="—"}
+ else{const c=deck[di];$("#fFront").innerHTML=`<span class="pill" style="margin-bottom:14px">Unit ${c.u} · ${esc(c.src.map(s=>SRCN[s]||s).join(" · "))}</span><div class="w">${esc(c.w)}</div>${c.forms.length?`<div class="posf">${esc(c.forms.join(" · "))}</div>`:""}${spkBtn(c.w)}<div class="hint">Bấm để xem nghĩa</div>`;
+ $("#fBack").innerHTML=`<div class="w">${esc(c.vi)}</div>${c.ex?`<p class="ex" style="margin-top:12px">${esc(c.ex)}</p>${spkBtn(c.ex)}`:""}`;
+ $("#dPos").textContent=`${di+1}/${deck.length}`;$("#dKnow").textContent=isKnown(c,k)?"Bỏ đánh dấu":"Đã học ✓"}
+ const n=deck.filter(r=>isKnown(r,k)).length;$("#dBar").style.width=(deck.length?n/deck.length*100:0)+"%";$("#dTxt").textContent=`Đã học ${n}/${deck.length} thẻ trong bộ lọc này. Dữ liệu lưu trên trình duyệt này.`}
+let RV=null;
+function vReview(){$("#vPane").onchange=null;const pool=vFiltered().filter(r=>r.vi);
+ if(pool.length<4){$("#vPane").innerHTML='<div class="card"><p class="muted" style="margin:0">Cần ít nhất 4 mục có nghĩa trong bộ lọc để tạo bài ôn. Hãy nới bộ lọc.</p></div>';return}
+ if(!RV||RV.done===undefined){$("#vPane").innerHTML=`<div class="card rvstart"><span class="lab">Review mode</span><h3>Kiểm tra khả năng ghi nhớ</h3><p class="muted">${pool.length} mục trong bộ lọc hiện tại. Mỗi lượt 10 câu, chọn đáp án đúng trong 4 lựa chọn.</p>
+ <div class="row"><select id="rvDir" aria-label="Kiểu câu hỏi"><option value="en">Từ tiếng Anh → chọn nghĩa</option><option value="vi">Nghĩa tiếng Việt → chọn từ</option></select><button class="btn" id="rvGo">Bắt đầu ôn</button></div></div>`;
+  $("#rvGo").onclick=()=>{const items=shuf(pool).slice(0,Math.min(10,pool.length));RV={dir:$("#rvDir").value,items,i:0,ok:0,wrong:[],done:false,pool};rvShow()};return}
+ rvShow()}
+function rvShow(){const R=RV;if(R.i>=R.items.length){R.done=true;
+  $("#vPane").innerHTML=`<div class="card"><span class="lab">Kết quả</span><div class="score">${R.ok}/${R.items.length}</div><p class="muted">${R.ok===R.items.length?"Tuyệt vời – bạn nhớ hết!":"Xem lại các mục chưa nhớ bên dưới."}</p>
+  ${R.wrong.length?`<div class="list">${R.wrong.map(r=>`<div class="li"><div class="t"><b>${esc(r.w)}</b> — ${esc(r.vi)}</div>${spkBtn(r.w)}</div>`).join("")}</div>`:""}
+  <div class="row" style="margin-top:16px"><button class="btn" id="rvAgain">Ôn lượt mới</button>${R.wrong.length?'<button class="btn g" id="rvWrong">Ôn lại câu sai</button>':""}</div></div>`;
+  $("#rvAgain").onclick=()=>{RV=null;vReview()};const w=$("#rvWrong");if(w)w.onclick=()=>{RV={...R,items:shuf(R.wrong),i:0,ok:0,wrong:[],done:false};rvShow()};return}
+ const r=R.items[R.i];const opts=shuf([r,...shuf(R.pool.filter(x=>x!==r&&x.vi!==r.vi)).slice(0,3)]);
+ const qT=R.dir==="en"?r.w:r.vi,oT=x=>R.dir==="en"?x.vi:x.w;
+ $("#vPane").innerHTML=`<div class="card"><div class="tsh"><span class="pill">${R.dir==="en"?"EN → VI":"VI → EN"}</span><span class="meter" style="margin-inline-start:auto">${R.i+1}/${R.items.length}</span><span class="meter">${R.ok} đúng</span></div>
+ <div class="bar"><i style="width:${R.i/R.items.length*100}%"></i></div><div class="big">${esc(qT)}</div>${R.dir==="en"?`<div style="text-align:center;margin:-12px 0 16px">${spkBtn(r.w)}</div>`:""}
+ <div class="list" id="rvOpts">${opts.map((o,j)=>`<button class="opt" data-j="${j}"><b>${"ABCD"[j]}.</b> ${esc(oT(o))}</button>`).join("")}</div><div class="fb" id="rvFb" hidden></div>
+ <div class="row" style="margin-top:14px;justify-content:space-between"><button class="btn g" id="rvQuit">Dừng</button><button class="btn" id="rvNext" hidden>Câu tiếp</button></div></div>`;
+ let ans=false;$("#rvOpts").onclick=e=>{const b=e.target.closest(".opt");if(!b||ans)return;ans=true;const pick=opts[+b.dataset.j];
+  $$("#rvOpts .opt").forEach((x,j)=>{if(opts[j]===r)x.classList.add("ok");else if(x===b)x.classList.add("bad")});
+  if(pick===r)R.ok++;else R.wrong.push(r);$("#rvFb").hidden=false;$("#rvFb").innerHTML=(pick===r?'<span class="ok-t">Đúng.</span> ':'<span class="bad-t">Chưa đúng.</span> ')+`<b>${esc(r.w)}</b> — ${esc(r.vi)}`;$("#rvNext").hidden=false;$("#rvNext").focus()};
+ $("#rvNext").onclick=()=>{R.i++;rvShow()};$("#rvQuit").onclick=()=>{RV=null;vReview()}}
 
 /* ================= LEARN ================= */
-let deck=[],di=0,dfil="all";
 const L={
-cards(){const known=store.get("known",[]);
- return `<div class="row" style="margin-bottom:14px"><select id="dFil" aria-label="Lọc"><option value="all">Tất cả (${V.length} từ)</option><option value="4">Unit 4</option><option value="5">Unit 5</option><option value="gs">Unit 5 · Handout: Getting Started</option><option value="cop">Unit 5 · Handout: UN Climate Conferences</option><option value="key">Unit 5 · Key terms</option><option value="todo">Chưa thuộc</option></select><button class="btn g" id="dShuf">Trộn thẻ</button><span class="muted small">Bấm vào thẻ để lật · phím ← → để chuyển</span></div>
- <div class="deck"><div><div class="flip" id="flip" tabindex="0" role="button" aria-label="Lật thẻ"><div class="fi"><div class="face front" id="fFront"></div><div class="face back" id="fBack"></div></div></div>
- <div class="row" style="justify-content:center;margin-top:14px"><button class="btn g" id="dPrev">← Trước</button><b id="dPos"></b><button class="btn g" id="dNext">Sau →</button><button class="btn o" id="dKnow"></button></div></div>
- <div class="card"><h3>Tiến độ</h3><div class="bar"><i id="dBar"></i></div><p class="muted small" id="dTxt" style="margin-top:8px"></p><p class="small">Mẹo: nói to từ và câu ví dụ mỗi lần lật thẻ, sau đó vào mục <a href="#games">Trò chơi</a> để kiểm tra lại trí nhớ.</p></div></div>
- <h3 style="margin-top:28px">Danh sách từ vựng</h3><input type="search" id="vSearch" placeholder="Tìm từ hoặc nghĩa…" style="width:100%;max-width:420px;margin-bottom:12px">
- <div class="list" id="vList"></div>`},
+cards(){return `<div class="vhead"><div><span class="lab">Vocabulary index</span><h3 style="margin:2px 0 0;font-size:24px">Bảng tổng hợp từ vựng Unit 4 & 5</h3><p class="muted small" style="margin:4px 0 0">Tổng hợp tự động từ toàn bộ dữ liệu từ vựng đang có: ASEAN Youth vocab, Key terms, Handout, word family, idioms, traditional games.</p></div><p class="vcount" id="vCount"></p></div>
+ <div class="vmodes" id="vModes"><button data-m="table"><b>Table mode</b><span>Tra cứu toàn bộ từ</span></button><button data-m="flash"><b>Flashcard mode</b><span>Học từng từ</span></button><button data-m="review"><b>Review mode</b><span>Kiểm tra ghi nhớ</span></button></div>
+ <div class="vbar card"><label class="vsearch">Tìm kiếm<input type="search" id="vSearch" placeholder="Từ, nghĩa hoặc ví dụ…" value="${esc(VF.q)}"></label>
+ <label>Unit<select id="vU"><option value="all">Tất cả</option><option value="4">Unit 4</option><option value="5">Unit 5</option></select></label>
+ <label>Từ loại<select id="vF"><option value="all">Tất cả</option><option value="n">Danh từ (n, np)</option><option value="v">Động từ (v, vp, phrasal v)</option><option value="adj">Tính từ (adj)</option><option value="adv">Trạng từ (adv)</option><option value="idiom">Thành ngữ (idiom)</option></select></label>
+ <label>Nguồn<select id="vS"><option value="all">Tất cả</option>${Object.entries(SRCN).map(([k,v])=>`<option value="${k}">${esc(v)}</option>`).join("")}</select></label>
+ <label>Trạng thái<select id="vSt"><option value="all">Tất cả</option><option value="done">Đã học</option><option value="todo">Chưa học</option></select></label>
+ <label>Sắp xếp<select id="vO"><option value="order">Theo bài học</option><option value="az">A → Z</option><option value="za">Z → A</option></select></label></div>
+ <div id="vPane"></div>`},
 wf(){const t=(rows,u)=>`<h3 style="margin-top:8px">${uPill(u)} Word family</h3><div class="scroll"><table class="stack"><thead><tr><th>Noun (n)</th><th>Verb (v)</th><th>Adjective (adj)</th><th>Adverb (adv)</th></tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
  return `<div class="cols" style="margin-bottom:22px"><div class="card"><h3>Bước 1 – Xác định vị trí cần loại từ gì</h3><ul class="clean">
 <li><b>Danh từ (N)</b>: sau a/an/the, tính từ sở hữu (my, her…), tính từ; làm chủ ngữ / tân ngữ → <i>raise <mark>awareness</mark></i></li>
@@ -855,24 +1054,12 @@ skill(){return `<h3 style="margin-bottom:12px">${uPill(4)} Unit 4 – Reading & 
  </tbody></table></div></div></div>`}
 };
 function learn(t){$$("#ltabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));$("#lbody").innerHTML=L[t]();
- if(t==="cards"){$("#dFil").value=dfil;buildDeck();
-  $("#dFil").onchange=e=>{dfil=e.target.value;buildDeck()};$("#dShuf").onclick=()=>{deck=shuf(deck);di=0;showCard()};
-  $("#dPrev").onclick=()=>{di=(di-1+deck.length)%deck.length;showCard()};$("#dNext").onclick=()=>{di=(di+1)%deck.length;showCard()};
-  $("#flip").onclick=()=>$("#flip").classList.toggle("on");$("#flip").onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();$("#flip").classList.toggle("on")}};
-  $("#dKnow").onclick=()=>{if(!deck.length)return;const w=deck[di][0];let k=store.get("known",[]);k=k.includes(w)?k.filter(x=>x!==w):[...k,w];store.set("known",k);showCard();vList()};
-  $("#vSearch").oninput=vList;vList()}
+ if(t==="cards"){[["#vU","u"],["#vF","f"],["#vS","s"],["#vSt","st"],["#vO","o"]].forEach(([id,k])=>{$(id).value=VF[k];$(id).onchange=e=>{VF[k]=e.target.value;RV=null;vRender()}});
+  let tm;$("#vSearch").oninput=e=>{clearTimeout(tm);tm=setTimeout(()=>{VF.q=e.target.value;RV=null;vRender()},150)};
+  $("#vModes").onclick=e=>{const b=e.target.closest("[data-m]");if(b){VF.m=b.dataset.m;RV=null;vRender()}};vRender()}
  if(t==="gram")gramInit();
  if(t==="idioms"){const f=()=>{const u=$("#iFil").value;$("#iGrid").innerHTML=ID.filter(i=>u==="all"||i[4]==u).map(i=>`<div class="card"><div class="row" style="justify-content:space-between">${uPill(i[4])}${spkBtn(i[0]+". "+i[3])}</div><h3 style="margin-top:10px;color:var(--blue2)">${esc(i[0])}${i[6]?`<span class="pos">${esc(i[6])}</span>`:""}</h3><span class="pos" style="margin:0">${esc(i[5])}</span><p><b>${esc(i[1])}</b><br><span class="muted small">${esc(i[2])}</span></p><p class="ex small" style="margin:0">${esc(i[3])}</p></div>`).join("")};$("#iFil").onchange=f;f()}
 }
-function buildDeck(){const k=store.get("known",[]);deck=V.filter(v=>dfil==="all"||(dfil==="todo"?!k.includes(v[0]):(dfil==="gs"||dfil==="cop"||dfil==="key")?v[4]===dfil:v[3]==dfil));di=0;showCard()}
-function showCard(){const k=store.get("known",[]);$("#flip").classList.remove("on");
- if(!deck.length){$("#fFront").innerHTML='<div class="w">Bạn đã thuộc hết!</div><div class="hint">Chọn bộ lọc khác để ôn lại.</div>';$("#fBack").innerHTML="";$("#dPos").textContent="0/0";$("#dKnow").textContent="—"}
- else{const c=deck[di];$("#fFront").innerHTML=`<span class="pill" style="margin-bottom:14px">Unit ${c[3]}${c[4]==="gs"?" · Handout: Getting Started":c[4]==="cop"?" · Handout: UN Climate Conferences":c[4]==="key"?" · Key term":""}</span><div class="w">${esc(c[0])}</div>${POS[c[0]]?`<div class="posf">${esc(POS[c[0]])}</div>`:""}${spkBtn(c[0])}<div class="hint">Bấm để xem nghĩa</div>`;
- $("#fBack").innerHTML=`<div class="w">${esc(c[1])}</div><p class="ex" style="margin-top:12px">${esc(c[2])}</p>${spkBtn(c[2])}`;
- $("#dPos").textContent=`${di+1}/${deck.length}`;$("#dKnow").textContent=k.includes(c[0])?"Bỏ đánh dấu":"Đã thuộc ✓"}
- const n=k.length;$("#dBar").style.width=(n/V.length*100)+"%";$("#dTxt").textContent=`Đã thuộc ${n}/${V.length} từ. Dữ liệu lưu trên trình duyệt này.`}
-function vList(){const q=($("#vSearch").value||"").toLowerCase();const k=store.get("known",[]);
- $("#vList").innerHTML=V.filter(v=>(v[0]+" "+v[1]).toLowerCase().includes(q)).map(v=>`<div class="li"><div class="t">${uPill(v[3])} <b>${esc(v[0])}</b>${posTag(v[0])} — ${esc(v[1])} ${k.includes(v[0])?'<span class="ok-t small">· đã thuộc</span>':""}<br><span class="ex small">${esc(v[2])}</span></div>${spkBtn(v[0])}</div>`).join("")||'<p class="muted">Không tìm thấy từ nào.</p>'}
 $("#ltabs").onclick=e=>{const b=e.target.closest("button");if(b)learn(b.dataset.t)};
 document.addEventListener("keydown",e=>{if(!$("#v-learn").classList.contains("on")||!$("#flip")||/INPUT|SELECT/.test(document.activeElement.tagName))return;if(e.key==="ArrowRight")$("#dNext").click();if(e.key==="ArrowLeft")$("#dPrev").click()});
 
