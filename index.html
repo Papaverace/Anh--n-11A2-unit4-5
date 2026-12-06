@@ -799,6 +799,81 @@ html.fx .cdiv .st{animation:tw2 6s ease-in-out infinite}
 .mc{aspect-ratio:auto!important;min-height:96px;width:100%}
 @media(max-width:600px){.mc{min-height:84px;font-size:12.5px;padding:8px 6px}}
 .hero{border-bottom:0}
+/* ===== Grammar study cards ===== */
+.gc-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.gc-act{min-height:38px;padding:7px 14px;font-size:13.5px}
+.gc-act.on{background:var(--star);border-color:#EFDDB0;color:#8A6410}
+.gc-leg{margin:14px 2px 6px}
+.gc-list{display:grid;gap:18px;margin-top:10px}
+.gc{position:relative;background:linear-gradient(180deg,#FFFFFF,#F9FBFF);border:1px solid #E1E9F6;border-radius:20px;box-shadow:0 1px 2px rgba(52,70,109,.04),0 10px 30px rgba(101,121,217,.07);padding:20px 22px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .3s}
+.gc::before{content:"";position:absolute;right:18px;top:16px;width:64px;height:28px;pointer-events:none;opacity:.55;
+background:radial-gradient(closest-side,#fff,rgba(255,255,255,0)) 0 8px/34px 20px no-repeat,radial-gradient(closest-side,#E6F1FD,rgba(230,241,253,0)) 18px 0/40px 26px no-repeat}
+.gc::after{content:"✦";position:absolute;left:12px;bottom:10px;font-size:10px;color:#D6CBF3;pointer-events:none}
+html.fx .gc:hover{transform:translateY(-3px);box-shadow:0 2px 6px rgba(52,70,109,.05),0 18px 40px rgba(101,121,217,.14);border-color:#D2E2F6}
+.gc-h{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"meta ctl" "title ctl";gap:6px 12px;align-items:start;position:relative;z-index:1}
+.gc-meta{grid-area:meta;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.gc-no{font:600 11.5px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.gc-cat{font:600 11px var(--body);color:var(--acc);background:var(--lav2);border:1px solid #E0D6F6;border-radius:999px;padding:1px 9px}
+.gc-title{grid-area:title;cursor:pointer}
+.gc-title h3{font:600 clamp(22px,2.4vw,27px)/1.2 var(--head);margin:2px 0 2px;color:var(--ink)}
+.gc-title p{margin:0;font:italic 500 16px/1.4 var(--head);color:var(--acc)}
+.gc-ctl{grid-area:ctl;display:flex;gap:4px;align-items:center}
+.gc-tg{width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);background:#fff;display:grid;place-items:center}
+.gc-tg span{width:9px;height:9px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg) translate(-2px,-2px);transition:transform .35s}
+.gc.open .gc-tg span{transform:rotate(-135deg) translate(-2px,-2px)}
+.gc-tg:hover{border-color:var(--ice);background:var(--ice2)}
+.gc-lbl{font:600 11px var(--body);letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;display:flex;align-items:center;gap:6px}
+.gc-lbl::before{content:"✦";font-size:10px}
+.gc-formula{margin-top:16px;background:#EDF5FF;border:1px solid #D3E5FA;border-radius:16px;padding:14px 16px}
+.gc-formula .gc-lbl{color:#4A6FB0}
+.gc-fgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.gc-f{background:#fff;border:1px solid #D9E8FA;border-radius:12px;padding:12px 14px;box-shadow:0 1px 2px rgba(52,70,109,.04)}
+.gc-fx{font:500 clamp(15px,1.6vw,17px)/1.9 var(--code);color:var(--ink);word-spacing:-1px}
+.gc-fx .fs,.gc-fx .fa,.gc-fx .fv,.gc-fx .fo{white-space:nowrap;display:inline-block;line-height:1.5}
+.gc-role{margin:6px 0 0;font:500 13px var(--body);color:var(--mute);border-top:1px dashed #DCE8F7;padding-top:6px}
+.gc-body{display:none}
+.gc.open .gc-body{display:block}
+html.fx .gc.open .gc-body{animation:gcopen .45s ease both}
+@keyframes gcopen{from{opacity:0}to{opacity:1}}
+.gc-two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.gc-usage{background:#F6F2FE;border:1px solid #E3DAF7;border-radius:16px;padding:14px 16px}
+.gc-usage .gc-lbl{color:var(--acc)}
+.gc-usage ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.gc-usage li{position:relative;padding-inline-start:22px;display:grid;gap:2px}
+.gc-usage li::before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#B9A6E8);box-shadow:0 0 0 3px rgba(185,166,232,.2)}
+.gc-usage li b{font:600 15px/1.4 var(--body);color:var(--ink)}
+.gc-usage li span{font-size:14px;line-height:1.55;color:var(--mute)}
+.gc-sig{background:#EEF7FC;border:1px solid #D5EAF5;border-radius:16px;padding:14px 16px}
+.gc-sig .gc-lbl{color:#3F7FA6}
+.gc-tags{display:flex;flex-wrap:wrap;gap:7px}
+.gc-sig .sig{background:#fff;border-color:#CFE5F2;color:#34466D;font:500 13px var(--body);padding:5px 11px;border-radius:999px;min-height:32px}
+.gc-sig .sig.sm{font-size:12.5px;padding:3px 10px;min-height:28px}
+.gc-sub{margin:12px 0 7px;font:600 12px var(--body);color:var(--mute)}
+.gc-extra{display:none!important}
+.more .gc-extra{display:inline-flex!important}
+.gc-ex .more .gc-extra,.gc-ex.more .gc-extra{display:flex!important}
+html.fx .more .gc-extra{animation:gcopen .4s ease both}
+.gc-more{margin-top:10px;border:0;background:none;color:var(--blue2);font:600 13px var(--body);padding:6px 0;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+.gc-ex{margin-top:14px;background:#FFFBF3;border:1px solid #F1E6CC;border-radius:16px;padding:14px 16px}
+.gc-ex .gc-lbl{color:#9A7420}
+.gc-exl{display:grid;gap:8px}
+.gc-e{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #F2EAD8;border-radius:12px;padding:10px 12px}
+.gc-e .t{flex:1}.gc-e p{margin:0}
+.gc-e .en{font:500 16px/1.55 var(--body);color:var(--ink)}
+.gc-e .vi{font-size:14px;color:var(--mute);margin-top:2px}
+.gc-e .eq{font:500 12.5px var(--code);color:var(--blue2);margin-top:3px}
+.gc-e .spk{width:38px;height:38px}
+.gc-foot{display:flex;justify-content:flex-end;margin-top:14px}
+.glink2{min-height:40px;font-size:14px}
+:root[data-theme=dark] .gc{background:var(--card);border-color:var(--line)}
+:root[data-theme=dark] .gc-formula{background:#1F2D55;border-color:var(--line)}:root[data-theme=dark] .gc-f{background:var(--card);border-color:var(--line)}
+:root[data-theme=dark] .gc-usage{background:#272350;border-color:var(--line)}:root[data-theme=dark] .gc-sig{background:#1E2E4E;border-color:var(--line)}:root[data-theme=dark] .gc-ex{background:#2A2638;border-color:var(--line)}
+:root[data-theme=dark] .gc-e,:root[data-theme=dark] .gc-sig .sig,:root[data-theme=dark] .gc-tg{background:var(--card);border-color:var(--line);color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .gc{background:var(--card);border-color:var(--line)}
+:root:not([data-theme=light]) .gc-formula{background:#1F2D55;border-color:var(--line)}:root:not([data-theme=light]) .gc-f{background:var(--card);border-color:var(--line)}
+:root:not([data-theme=light]) .gc-usage{background:#272350;border-color:var(--line)}:root:not([data-theme=light]) .gc-sig{background:#1E2E4E;border-color:var(--line)}:root:not([data-theme=light]) .gc-ex{background:#2A2638;border-color:var(--line)}
+:root:not([data-theme=light]) .gc-e,:root:not([data-theme=light]) .gc-sig .sig,:root:not([data-theme=light]) .gc-tg{background:var(--card);border-color:var(--line);color:var(--ink)}}
+@media(max-width:760px){.gc{padding:16px}.gc-two{grid-template-columns:minmax(0,1fr)}.gc-fgrid{grid-template-columns:minmax(0,1fr)}.gc::before{display:none}.gc-foot{justify-content:stretch}.glink2{width:100%}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll(".stack td:not([data-l])")){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest("table").rows[0].cells[i]?.textContent||""}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1324,10 +1399,38 @@ function gramView(){return `<div class="gwrap"><aside class="gnav" id="gnav">
  <span class="gsec">Cấu trúc</span>
  ${GR.map((g,i)=>`<button data-gi="${i}"><span class="pill ${g.u==5?"u5":""}">U${g.u}</span> ${esc(g.t)}</button>`).join("")}</aside><div id="gbody"></div></div>`}
 function gnavOn(sel){$$("#gnav button").forEach(b=>b.classList.toggle("on",b.matches(sel)));const ab=$("#gnav .on");if(ab&&innerWidth<=860)ab.parentNode.scrollTo({left:ab.offsetLeft-16,behavior:"smooth"})}
+function gcBind(k){const gb=$("#gbody");if(k!=="ov"){gb.onclick=null;return}
+ gb.onclick=e=>{const t=e.target.closest("[data-gtog]");if(t){const c=t.closest(".gc");const op=!c.classList.contains("open");c.classList.toggle("open",op);t.setAttribute("aria-expanded",op);t.setAttribute("aria-label",op?"Thu gọn":"Mở rộng");const st=gramSpecial.open||(gramSpecial.open=new Set([0]));op?st.add(+t.dataset.gtog):st.delete(+t.dataset.gtog);return}
+  const f=e.target.closest("[data-gfav]");if(f){let a=store.get("gfav",[]);const id=f.dataset.gfav;a=a.includes(id)?a.filter(x=>x!==id):[...a,id];store.set("gfav",a);f.classList.toggle("on",a.includes(id));f.setAttribute("aria-pressed",a.includes(id));return}
+  const mo=e.target.closest("[data-more]");if(mo){const sec=mo.closest("section");const on=sec.classList.toggle("more");mo.setAttribute("aria-expanded",on);mo.textContent=on?"Show less":(mo.dataset.more==="ex"?`Show more (${sec.querySelectorAll(".gc-extra").length})`:"Show more");return}
+  const a=e.target.closest("[data-gca]");if(a){const v=a.dataset.gca;if(v==="fav"){gramSpecial.fav=!gramSpecial.fav;gramSpecial("ov");return}const st=gramSpecial.open=new Set();const op=v==="open";if(op)GR.forEach((_,i)=>st.add(i));$$("#gbody .gc").forEach(c=>{c.classList.toggle("open",op);const b=c.querySelector("[data-gtog]");b.setAttribute("aria-expanded",op)});return}
+  const hd=e.target.closest(".gc-title");if(hd)hd.closest(".gc").querySelector("[data-gtog]").click()}}
 function gramSpecial(k){gsp=k;$("#gbody").classList.remove("quizmode");gnavOn(`[data-gs="${k}"]`);$(".gwrap").classList.add("wide");let h="";
- if(k==="ov")h=`<div class="card"><span class="lab">Grammar overview</span><h2 style="margin:4px 0 6px">Tổng hợp cấu trúc ngữ pháp Unit 4 – 5</h2><p class="muted" style="margin:0">Bài học Unit 4 và Unit 5 không có phần thì (tense); bảng dưới tổng hợp toàn bộ cấu trúc ngữ pháp có trong đề cương. Bấm tên cấu trúc để xem chi tiết.</p></div>
- <div class="card" style="margin-top:16px;padding:0;overflow:hidden">${FLEG.replace('class="fleg"','class="fleg" style="padding:14px 18px 0"')}<div class="scroll" style="padding:14px 18px 18px"><table class="gov stack"><thead><tr><th>Structure</th><th>Formula</th><th>Usage</th><th>Signal words</th><th>Example</th></tr></thead><tbody>
- ${GR.map((g,i)=>{const m=GMETA[g.id]||{};const ex=g.p[0].ex[0][0];return `<tr><td><button class="glink" data-gi="${i}"><b>${esc(m.en||g.t)}</b></button><br><span class="muted small">${esc(m.vi||"")}</span><br>${uPill(g.u)}</td><td>${g.f.map(x=>`<div class="fline">${fml(x)}</div>`).join("")}</td><td><ul class="clean small">${g.p.map(p=>`<li>${esc(p.h)}</li>`).join("")}</ul></td><td>${(m.sig||[]).slice(0,4).map(x=>`<span class="sig sm">${esc(x)}</span>`).join("")}${(m.sig||[]).length>4?`<span class="muted small"> +${m.sig.length-4}</span>`:""}</td><td class="small">${hl(ex)}</td></tr>`}).join("")}</tbody></table></div></div>`;
+ if(k==="ov"){const favs=store.get("gfav",[]);const onlyFav=gramSpecial.fav||false;
+  const CAT={gerund:"Gerund & Infinitive",toinf:"Gerund & Infinitive",bare:"Gerund & Infinitive",core:"Participle clauses",pres:"Participle clauses",past:"Participle clauses",perfect:"Participle clauses",bridge:"Unit 4 – 5 bridge"};
+  const split=f=>{const notes=[];const core=f.replace(/\s*\(([^)]*)\)/g,(m,x)=>/[à-ỹđĐ]|,/.test(x)?(notes.push(x),""):m).trim();return[core,notes.join(" · ")]};
+  const tags=(arr,cls,max)=>`<div class="gc-tags">${arr.map((x,j)=>`<button class="sig ${cls}${j>=max?" gc-extra":""}" data-say="${esc(x.replace(/\(.*?\)/g,""))}">${esc(x)}</button>`).join("")}</div>`;
+  const list=GR.map((g,i)=>({g,i})).filter(({g})=>!onlyFav||favs.includes(g.id));
+  h=`<div class="gc-top card"><div><span class="lab">Grammar overview</span><h2 style="margin:4px 0 4px">Grammar study cards</h2><p class="muted" style="margin:0">${GR.length} cấu trúc ngữ pháp của Unit 4 và Unit 5 — mỗi thẻ gồm công thức, cách dùng, dấu hiệu nhận biết và ví dụ.</p></div>
+  <div class="row"><button class="btn g gc-act" data-gca="open">Mở tất cả</button><button class="btn g gc-act" data-gca="close">Thu gọn tất cả</button><button class="btn g gc-act ${onlyFav?"on":""}" data-gca="fav" aria-pressed="${onlyFav}">★ Chỉ yêu thích</button></div></div>
+  ${FLEG.replace('class="fleg"','class="fleg gc-leg"')}
+  ${list.length?"":`<div class="card"><p class="muted" style="margin:0">Bạn chưa đánh dấu cấu trúc yêu thích nào. Bấm ☆ trên từng thẻ để thêm.</p></div>`}
+  <div class="gc-list">${list.map(({g,i})=>{const m=GMETA[g.id]||{};const open=(gramSpecial.open||new Set([0])).has(i);const fav=favs.includes(g.id);
+   const extraSig=g.id==="gerund"?GER:g.id==="toinf"?INF:[];const sigs=[...(m.sig||[])];
+   const ex=g.p.flatMap(p=>p.ex);
+   return `<article class="gc ${open?"open":""}" data-gcard="${i}">
+   <div class="gc-h"><div class="gc-meta"><span class="gc-no">Cấu trúc ${i+1}/${GR.length}</span>${uPill(g.u)}<span class="gc-cat">${esc(CAT[g.id]||"")}</span></div>
+    <div class="gc-title"><h3>${esc(m.en||g.t)}</h3><p>${esc(g.sub)}</p></div>
+    <div class="gc-ctl"><button class="fav ${fav?"on":""}" data-gfav="${esc(g.id)}" aria-pressed="${fav}" aria-label="Yêu thích: ${esc(m.en||g.t)}" title="Yêu thích"><svg viewBox="0 0 24 24"><path d="M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/></svg></button><button class="gc-tg" data-gtog="${i}" aria-expanded="${open}" aria-label="${open?"Thu gọn":"Mở rộng"}"><span></span></button></div></div>
+   <section class="gc-formula"><p class="gc-lbl">Formula</p><div class="gc-fgrid">${g.f.map(f=>{const[c,n]=split(f);return `<div class="gc-f"><div class="gc-fx">${fml(c)}</div>${n?`<p class="gc-role">${esc(n)}</p>`:""}</div>`}).join("")}</div></section>
+   <div class="gc-body">
+    <div class="gc-two">
+     <section class="gc-usage"><p class="gc-lbl">Usage</p><ul>${g.p.map(p=>`<li><b>${esc(p.h)}</b><span>${esc(p.d)}</span></li>`).join("")}</ul></section>
+     <section class="gc-sig"><p class="gc-lbl">Signal words</p>${tags(sigs,"",99)}${extraSig.length?`<p class="gc-sub">${g.id==="gerund"?"Động từ + V-ing":"Động từ + to V"} · ${extraSig.length}</p>${tags(extraSig,"sm",8)}<button class="gc-more" data-more="sig" aria-expanded="false">Show more</button>`:""}</section>
+    </div>
+    <section class="gc-ex"><p class="gc-lbl">Examples</p><div class="gc-exl">${ex.map((e,j)=>`<div class="gc-e${j>=3?" gc-extra":""}"><div class="t"><p class="en">${hl(e[0])}</p><p class="vi">${esc(e[1])}</p>${e[2]?`<p class="eq">${esc(e[2])}</p>`:""}</div>${spkBtn(plain(e[0]))}</div>`).join("")}</div>${ex.length>3?`<button class="gc-more" data-more="ex" aria-expanded="false">Show more (${ex.length-3})</button>`:""}</section>
+    <div class="gc-foot"><button class="btn g glink2" data-gi="${i}">Xem bài chi tiết & kiểm tra nhanh →</button></div>
+   </div></article>`}).join("")}</div>`}
  if(k==="sig"){const adjs=["delighted","glad","happy","pleased","sad","sorry","essential","important","necessary","vital"];
   h=`<div class="card"><span class="lab">Signal words</span><h2 style="margin:4px 0 6px">Dấu hiệu nhận biết</h2><p class="muted" style="margin:0">Thấy những từ / cụm này → nghĩ ngay đến dạng động từ tương ứng. Bấm vào tag để nghe phát âm.</p></div>
   <div class="cols" style="margin-top:16px">
@@ -1337,7 +1440,7 @@ function gramSpecial(k){gsp=k;$("#gbody").classList.remove("quizmode");gnavOn(`[
   <div class="card"><h3>→ Mệnh đề phân từ <span class="muted small">(Unit 5)</span></h3><p class="qhead">V-ing – chủ động</p>${sigTags(GMETA.pres.sig)}<p class="qhead" style="margin-top:14px">V3 – bị động</p>${sigTags(GMETA.past.sig)}<p class="qhead" style="margin-top:14px">Hoàn thành & bị động</p>${sigTags(GMETA.perfect.sig)}</div></div>`}
  if(k==="cmp")h=`<div class="card"><span class="lab">Comparison</span><h2 style="margin:4px 0 6px">Các cặp cấu trúc dễ nhầm</h2><p class="muted" style="margin:0">Đặt cạnh nhau để thấy rõ khác biệt về cấu trúc và cách dùng.</p></div>
  ${COMP.map((c,i)=>`<section class="cmp card"><h3><span class="pn sm">${i+1}</span>${esc(c.t)}</h3><div class="cmpg">${[c.a,c.b].map(s=>`<div class="cmpc"><p class="qhead">${esc(s[0])}</p><div class="fline big2">${fml(s[1])}</div>${s[2].map(e=>`<div class="exr"><div class="t"><div class="en">${hl(e)}</div></div>${spkBtn(plain(e))}</div>`).join("")}</div>`).join('<div class="vs">vs</div>')}</div><p class="cmpd"><b>Khác biệt chính:</b> ${esc(c.d)}</p></section>`).join("")}`;
- $("#gbody").innerHTML=h}
+ $("#gbody").innerHTML=h;gcBind(k)}
 function gTimeline(){const t=(GR.find(x=>x.id==="perfect")||{}).table||[];
  const pos=w=>/TRƯỚC/.test(w)?"before":/Cùng lúc \/ ngay trước/.test(w)?"near":/Cùng lúc/.test(w)?"same":"none";
  return `<h3 class="gh">Timeline – thời điểm so với hành động chính</h3><div class="card tl"><div class="tlhead"><span></span><div class="tlscale"><span>Trước</span><span>Hành động chính</span><span>Sau</span></div><span></span></div>
@@ -1369,7 +1472,7 @@ function gramShow(i){gsp=null;gi=i;$("#gbody").classList.remove("quizmode");$(".
   w.querySelectorAll(".gqo").forEach(x=>{if(x.dataset.v===a)x.classList.add("ok");else if(x===b)x.classList.add("bad")});
   w.querySelector(".gqf").innerHTML=(b.dataset.v===a?'<span class="ok-t">Đúng rồi!</span> ':'<span class="bad-t">Chưa đúng.</span> ')+esc(w.dataset.e)}}
 let gfirst=true;
-function gramInit(){$("#lbody").onclick=e=>{const b=e.target.closest("[data-gi]");if(b){gramShow(+b.dataset.gi);if(b.classList.contains("glink"))$("#lbody").scrollIntoView({block:"start"});return}const s=e.target.closest("[data-gs]");if(s)gramSpecial(s.dataset.gs)};if(gfirst){gfirst=false;gramSpecial("ov")}else if(gsp)gramSpecial(gsp);else gramShow(gi)}
+function gramInit(){$("#lbody").onclick=e=>{const b=e.target.closest("[data-gi]");if(b){gramShow(+b.dataset.gi);if(b.matches(".glink,.glink2"))$("#lbody").scrollIntoView({block:"start"});return}const s=e.target.closest("[data-gs]");if(s)gramSpecial(s.dataset.gs)};if(gfirst){gfirst=false;gramSpecial("ov")}else if(gsp)gramSpecial(gsp);else gramShow(gi)}
 
 /* ================= VOCABULARY INDEX (built from the existing data, nothing new) ================= */
 const GAMES=[["Tug of war","kéo co"],["Stilt walking","đi cà kheo"],["Blind man's buff","bịt mắt bắt dê"],["Swing festival","hội đu"],["Sack race","nhảy bao bố"],["Pot breaking","đập niêu"],["Spinning tops","đánh quay"]];
