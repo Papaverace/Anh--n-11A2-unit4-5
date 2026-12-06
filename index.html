@@ -671,7 +671,7 @@ footer b{color:var(--lav)}
 
 <!-- LEARN -->
 <section class="view" id="v-learn"><div class="wrap">
-<div class="phead"><div><span class="lab">Learn</span><h2>Học bài</h2><p>Từ vựng, word family, idioms, collocations, ngữ pháp và kỹ năng của Unit 4 và Unit 5.</p></div></div>
+<div class="phead"><div><span class="lab">Learn</span><h2>Học bài</h2></div></div>
 <div class="tabs" id="ltabs">
 <button data-t="cards" class="on">Vocabulary</button><button data-t="wf">Word family</button><button data-t="idioms">Idioms</button><button data-t="col">Collocations & Phrasal verbs</button><button data-t="gram">Grammar</button><button data-t="skill">Kỹ năng</button>
 </div>
@@ -1189,7 +1189,7 @@ function vRender(){vCount();$$("#vModes button").forEach(b=>b.classList.toggle("
 function vTable(){const a=vFiltered(),k=store.get("known",[]);
  $("#vPane").innerHTML=a.length?`<div class="vtwrap"><table class="vtab"><thead><tr><th>STT</th><th>English word</th><th title="Đề cương chưa có phiên âm">IPA</th><th>Word form</th><th>Vietnamese meaning</th><th>Example</th><th>Đã học</th></tr></thead><tbody>
  ${a.map(r=>`<tr class="${isKnown(r,k)?"done":""}"><td class="num" data-l="STT">${r.n}</td><td data-l="Word"><div class="vw"><b>${esc(r.w)}</b>${spkBtn(r.w)}</div><div class="vsrc">${uPill(r.u)} ${r.src.map(s=>`<span>${esc(SRCN[s]||s)}</span>`).join(" · ")}</div></td><td class="ipa" data-l="IPA">—</td><td data-l="Form">${r.forms.length?r.forms.map(f=>`<span class="wf">${esc(f)}</span>`).join(""):'<span class="muted">—</span>'}</td><td data-l="Meaning">${r.vi?esc(r.vi):'<span class="muted">—</span>'}</td><td class="vex" data-l="Example">${r.ex?esc(r.ex):'<span class="muted">—</span>'}</td><td data-l="Đã học"><label class="ck"><input type="checkbox" data-k="${esc(r.k)}" ${isKnown(r,k)?"checked":""} aria-label="Đánh dấu đã học: ${esc(r.w)}"><span></span></label></td></tr>`).join("")}
- </tbody></table></div><p class="muted small" style="margin-top:10px">Cột IPA để trống vì đề cương và website chưa có phiên âm. Ô “—” nghĩa là dữ liệu gốc không có mục đó (ví dụ các từ trong bảng word family không kèm nghĩa / ví dụ).</p>`:'<div class="card"><p class="muted" style="margin:0">Không có từ nào khớp bộ lọc.</p></div>';
+ </tbody></table></div>`:'<div class="card"><p class="muted" style="margin:0">Không có từ nào khớp bộ lọc.</p></div>';
  $("#vPane").onchange=e=>{const c=e.target.closest("input[data-k]");if(!c)return;const r=IDX.find(x=>x.k===c.dataset.k);toggleKnown(r);c.closest("tr").classList.toggle("done",c.checked);vCount()}}
 function vFlash(){$("#vPane").onchange=null;
  $("#vPane").innerHTML=`<div class="deck"><div><div class="flip" id="flip" tabindex="0" role="button" aria-label="Lật thẻ"><div class="fi"><div class="face front" id="fFront"></div><div class="face back" id="fBack"></div></div></div>
@@ -1232,7 +1232,7 @@ function rvShow(){const R=RV;if(R.i>=R.items.length){R.done=true;
 
 /* ================= LEARN ================= */
 const L={
-cards(){return `<div class="vhead"><div><span class="lab">Vocabulary index</span><h3 style="margin:2px 0 0;font-size:24px">Bảng tổng hợp từ vựng Unit 4 & 5</h3><p class="muted small" style="margin:4px 0 0">Tổng hợp tự động từ toàn bộ dữ liệu từ vựng đang có: ASEAN Youth vocab, Key terms, Handout, word family, idioms, traditional games.</p></div><p class="vcount" id="vCount"></p></div>
+cards(){return `<div class="vhead"><div><span class="lab">Vocabulary index</span><h3 style="margin:2px 0 0;font-size:24px">Bảng tổng hợp từ vựng Unit 4 & 5</h3></div><p class="vcount" id="vCount"></p></div>
  <div class="vmodes" id="vModes"><button data-m="table"><b>Table mode</b><span>Tra cứu toàn bộ từ</span></button><button data-m="flash"><b>Flashcard mode</b><span>Học từng từ</span></button><button data-m="review"><b>Review mode</b><span>Kiểm tra ghi nhớ</span></button></div>
  <div class="vbar card"><label class="vsearch">Tìm kiếm<input type="search" id="vSearch" placeholder="Từ, nghĩa hoặc ví dụ…" value="${esc(VF.q)}"></label>
  <label>Unit<select id="vU"><option value="all">Tất cả</option><option value="4">Unit 4</option><option value="5">Unit 5</option></select></label>
